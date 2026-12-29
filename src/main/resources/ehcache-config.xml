@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ehcache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="http://ehcache.org/ehcache.xsd"
+         updateCheck="false">
+
+    <diskStore path="java.io.tmpdir/s2jh-ehcache"/>
+
+    <!-- DefaultCache setting. -->
+    <defaultCache maxElementsInMemory="50000" memoryStoreEvictionPolicy="LRU"
+                  timeToIdleSeconds="1800" timeToLiveSeconds="1800" overflowToDisk="false" diskPersistent="false"/>
+
+    <cache name="SpringSumDataCache" maxElementsInMemory="50000" memoryStoreEvictionPolicy="LRU"
+           timeToIdleSeconds="1800" timeToLiveSeconds="1800" overflowToDisk="false" diskPersistent="false"/>
+
+</ehcache>
